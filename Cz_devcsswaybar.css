@@ -1,0 +1,50 @@
+* {
+    font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands", "Roboto";
+    font-size: 13px;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+#custom-kali,
+#custom-power,
+#custom-terminal,
+#custom-browser,
+#taskbar button,
+#window,
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#clock {
+    background-color: #2e3440;
+    color: #eceff4;
+    border-radius: 8px;
+    padding: 2px 10px;
+    margin: 0 4px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Kali Start Button */
+#custom-kali {
+    background-color: #0087ff;
+    color: white;
+    font-size: 16px;
+}
+
+/* Power Button (Now on the left) */
+#custom-power {
+    background-color: #bf616a;
+    color: #ffffff;
+}
+
+#custom-separator {
+    color: #4c566a;
+    margin: 0 10px;
+    background: transparent;
+    border: none;
+}
+
+#network { background-color: #a3be8c; color: #2e3440; }
+#pulseaudio { background-color: #81a1c1; color: #2e3440; }

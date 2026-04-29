@@ -1,0 +1,66 @@
+{
+    "layer": "top",
+    "position": "bottom",
+    "height": 32,
+    "margin-bottom": 5,
+    "margin-left": 10,
+    "margin-right": 10,
+    "spacing": 0,
+
+    "modules-left": [
+        "custom/kali",      // Start Menu (Super+D)
+        "custom/power",     // Power moved here
+        "custom/terminal", 
+        "custom/browser", 
+        "custom/separator", 
+        "wlr/taskbar"
+    ],
+    "modules-center": ["hyprland/window"],
+    "modules-right": [
+        "pulseaudio", 
+        "network", 
+        "cpu", 
+        "memory", 
+        "clock"
+    ],
+
+    "custom/kali": {
+        "format": "", 
+        // This simulates pressing Super+D in Hyprland
+        "on-click": "hyprctl dispatch exec wofi --show drun", 
+        "tooltip": false
+    },
+
+    "custom/power": {
+        "format": "⏻",
+        "on-click": "wlogout",
+        "tooltip": false
+    },
+
+    "custom/separator": {
+        "format": "|",
+        "tooltip": false
+    },
+
+    "wlr/taskbar": {
+        "format": "{icon}",
+        "icon-size": 14,
+        "on-click": "activate"
+    },
+
+    "custom/terminal": { "format": "", "on-click": "kitty" },
+    "custom/browser": { "format": "", "on-click": "opera" },
+    
+    "network": {
+        "format-wifi": " {essid}",
+        "format-ethernet": "",
+        "on-click": "nm-connection-editor"
+    },
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "on-click": "pavucontrol"
+    },
+
+    "clock": { "format": " {:%H:%M}" }
+}
